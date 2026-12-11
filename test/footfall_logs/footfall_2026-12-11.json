@@ -1,0 +1,35 @@
+{
+    "device_id": "CAM_001",
+    "records": [
+        {
+            "timestamp": "2026-12-11T11:30:19.499882+05:30",
+            "date": "2026-12-11",
+            "timezone": "India Standard Time",
+            "utc_offset": "+0530",
+            "country": "India",
+            "people_in": 0,
+            "people_out": 0,
+            "net_count": 0
+        },
+        {
+            "timestamp": "2026-12-11T11:31:33.244031+05:30",
+            "date": "2026-12-11",
+            "timezone": "India Standard Time",
+            "utc_offset": "+0530",
+            "country": "India",
+            "people_in": 0,
+            "people_out": 0,
+            "net_count": 0
+        },
+        {
+            "timestamp": "2026-12-11T11:31:43.815307+05:30",
+            "date": "2026-12-11",
+            "timezone": "India Standard Time",
+            "utc_offset": "+0530",
+            "country": "India",
+            "people_in": 0,
+            "people_out": 0,
+            "net_count": 0
+        }
+    ]
+}
